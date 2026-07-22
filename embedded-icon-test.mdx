@@ -1,0 +1,22 @@
+---
+title: "Embedded Icon Test"
+description: "Repro for local icons embedded in component prop expressions on an auth-protected deployment"
+public: true
+---
+
+This page is public on an auth-protected deployment. Each card below points its
+`icon` at a **local** SVG via an embedded `<img>`. Before the asset-visibility
+fix, these local icons were never marked public, so the CDN refused them and the
+icons rendered broken.
+
+## String src
+
+<CardGroup cols={2}>
+  <Card title="Embedded img (string src)" icon={<img src="/images/embedded-icon-test.svg" alt="" />}>
+    `icon={<img src="/images/embedded-icon-test.svg" />}`
+  </Card>
+
+  <Card title="Embedded img (brace src)" icon={<img src={"/images/embedded-icon-test.svg"} alt="" />}>
+    `icon={<img src={"/images/embedded-icon-test.svg"} />}`
+  </Card>
+</CardGroup>

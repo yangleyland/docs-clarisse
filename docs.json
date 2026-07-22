@@ -16,6 +16,13 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "Icon Test",
+        "public": true,
+        "pages": [
+          "embedded-icon-test"
+        ]
       }
     ],
     "global": {
