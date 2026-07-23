@@ -20,3 +20,17 @@ icons rendered broken.
     `icon={<img src={"/images/embedded-icon-test.svg"} />}`
   </Card>
 </CardGroup>
+
+## Decoys that must stay untouched
+
+<Card title="Real icon + string decoy" icon={<img src="/images/embedded-icon-test.svg" alt="" />} note={'inline text src="/images/decoy-string.png" here'}>
+  The real icon becomes a CDN URL; the string prop containing src text stays relative.
+</Card>
+
+<Card title="Comment decoy" icon={/* src="/images/decoy-comment.png" */ <img src="/images/embedded-icon-test.svg" alt="" />}>
+  The commented-out src must stay relative.
+</Card>
+
+<Card title="Non-image element decoy" icon={<img src="/images/embedded-icon-test.svg" alt="" />} aside={<span src="/images/decoy-nonimage.png">x</span>}>
+  A src on a non-image element must stay relative.
+</Card>
