@@ -34,3 +34,13 @@ icons rendered broken.
 <Card title="Non-image element decoy" icon={<img src="/images/embedded-icon-test.svg" alt="" />} aside={<span src="/images/decoy-nonimage.png">x</span>}>
   A src on a non-image element must stay relative.
 </Card>
+
+## Code and prose decoys
+
+Plain prose containing a literal src="/images/decoy-prose.png" must stay relative.
+
+Inline code `<img src="/images/decoy-inline.png" />` must stay relative.
+
+```html
+<img src="/images/decoy-codeblock.png" alt="example" />
+```
